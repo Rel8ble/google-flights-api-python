@@ -11,7 +11,7 @@ You give it a route (IATA codes like `JFK` and `LAX`, several comma-separated ai
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -29,7 +29,7 @@ run = client.actor("rel8ble/google-flights-scraper").call(run_input={
     "maxResults": 10,
 })
 
-for f in client.dataset(run["defaultDatasetId"]).iterate_items():
+for f in client.dataset(run.default_dataset_id).iterate_items():
     print(f["price"], f["priceLevel"], f["departureTime"], f["flightNumbers"])
 ```
 

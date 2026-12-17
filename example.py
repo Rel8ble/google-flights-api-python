@@ -29,7 +29,7 @@ run_input = {
 }
 
 run = client.actor("rel8ble/google-flights-scraper").call(run_input=run_input)
-flights = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+flights = list(client.dataset(run.default_dataset_id).iterate_items())
 print(f"Got {len(flights)} itineraries for {len(dates)} dates")
 
 cheapest = {}
