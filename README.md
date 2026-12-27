@@ -2,7 +2,7 @@
 
 A short tutorial for pulling **Google Flights search results** (total price, Google's low/typical/high price level, airlines, flight numbers, stops, layovers, departure and arrival times, aircraft, legroom, CO2 emissions) into Python with the [Google Flights Scraper](https://apify.com/rel8ble/google-flights-scraper) on Apify. Google has no public Flights API (the old QPX Express API was shut down in 2018); this works as an unofficial one.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($0.50 per 1,000 itineraries). The code in this repo is MIT-licensed.
+> Disclosure: I built this actor; it's a paid tool on Apify ($0.90 per 1,000 itineraries). The code in this repo is MIT-licensed.
 
 ## How it works
 
